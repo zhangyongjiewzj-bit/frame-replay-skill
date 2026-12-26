@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frame Replay · 逐帧重演"
+  short_description: "从授权参考片提取运动，让关键画逐帧重演，检查脚步、表情和遮挡"
+  default_prompt: "用 $frame-replay 分析我的参考视频，先做最难的一秒，输出同帧对照和需要补画的位置。"
